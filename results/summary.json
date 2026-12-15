@@ -1,0 +1,1429 @@
+{
+  "source": "AI Energy Score results_v0 (Hugging Face), public measured GPU energy",
+  "n_measurements": 153,
+  "n_models": 153,
+  "n_tasks": 10,
+  "fits": {
+    "asr": {
+      "slope": 0.3448167609279412,
+      "intercept": -4.857941976957551,
+      "r2": 0.08412757675763682,
+      "n": 13,
+      "spread_ratio": 139.87287015019055
+    },
+    "image_captioning": {
+      "slope": 0.22954274989048543,
+      "intercept": -3.1220041713686637,
+      "r2": 0.48166777549781203,
+      "n": 10,
+      "spread_ratio": 3.933167440236823
+    },
+    "image_classification": {
+      "slope": 0.29598901053800186,
+      "intercept": -5.336963097431516,
+      "r2": 0.3853167612449693,
+      "n": 22,
+      "spread_ratio": 8.830601925144023
+    },
+    "image_generation": {
+      "slope": 0.9098187887254877,
+      "intercept": -8.77702467557841,
+      "r2": 0.2596190933512015,
+      "n": 12,
+      "spread_ratio": 8.778056164559718
+    },
+    "object_detection": {
+      "slope": 0.6065824202518315,
+      "intercept": -7.146461581029744,
+      "r2": 0.7937928418611591,
+      "n": 6,
+      "spread_ratio": 7.947820066373328
+    },
+    "question_answering": {
+      "slope": 1.0666586784190923,
+      "intercept": -11.466177719815938,
+      "r2": 0.6303023142558664,
+      "n": 18,
+      "spread_ratio": 3217.3475561573136
+    },
+    "sentence_similarity": {
+      "slope": 0.6528371593836682,
+      "intercept": -8.794956331696069,
+      "r2": 0.9820838810621784,
+      "n": 19,
+      "spread_ratio": 49.10202117488968
+    },
+    "summarization": {
+      "slope": 1.2022049491044788,
+      "intercept": -12.957705351668574,
+      "r2": 0.880420442601204,
+      "n": 6,
+      "spread_ratio": 5.464176378367014
+    },
+    "text_classification": {
+      "slope": 0.6034237179667856,
+      "intercept": -8.336751367040902,
+      "r2": 0.7087259078267314,
+      "n": 8,
+      "spread_ratio": 4.249634713992251
+    },
+    "text_generation": {
+      "slope": 0.8649462010265399,
+      "intercept": -9.716174465302103,
+      "r2": 0.9193868176970036,
+      "n": 39,
+      "spread_ratio": 796.520461975844
+    }
+  },
+  "pooled_fit": {
+    "slope": 0.8811475682672673,
+    "intercept": -9.800044784914855,
+    "r2": 0.5982989489625841,
+    "n": 153
+  },
+  "matched_size": {
+    "n_bands": 31,
+    "median_ratio": 2.1656477529074656,
+    "max_ratio": 98.93521348742483,
+    "bands": [
+      {
+        "band": "asr | band 10^7.5",
+        "ratio": 26.7000191356612
+      },
+      {
+        "band": "asr | band 10^8.0",
+        "ratio": 19.49822168119428
+      },
+      {
+        "band": "asr | band 10^8.5",
+        "ratio": 14.334588243132059
+      },
+      {
+        "band": "image_captioning | band 10^8.0",
+        "ratio": 1.633013190472968
+      },
+      {
+        "band": "image_captioning | band 10^8.5",
+        "ratio": 3.5109164754003728
+      },
+      {
+        "band": "image_captioning | band 10^9.5",
+        "ratio": 1.7265198470000713
+      },
+      {
+        "band": "image_classification | band 10^6.5",
+        "ratio": 1.330876448189062
+      },
+      {
+        "band": "image_classification | band 10^7.0",
+        "ratio": 2.8354196591012317
+      },
+      {
+        "band": "image_classification | band 10^7.5",
+        "ratio": 4.533791538770684
+      },
+      {
+        "band": "image_classification | band 10^8.0",
+        "ratio": 1.4245352900266024
+      },
+      {
+        "band": "image_generation | band 10^9.0",
+        "ratio": 6.500418059190452
+      },
+      {
+        "band": "image_generation | band 10^9.5",
+        "ratio": 4.2530554370014855
+      },
+      {
+        "band": "object_detection | band 10^7.5",
+        "ratio": 1.528782702771399
+      },
+      {
+        "band": "question_answering | band 10^7.5",
+        "ratio": 98.93521348742483
+      },
+      {
+        "band": "question_answering | band 10^8.0",
+        "ratio": 73.327429556827
+      },
+      {
+        "band": "question_answering | band 10^8.5",
+        "ratio": 68.99844956343293
+      },
+      {
+        "band": "sentence_similarity | band 10^8.0",
+        "ratio": 1.5502649119759264
+      },
+      {
+        "band": "sentence_similarity | band 10^8.5",
+        "ratio": 1.2530088239141366
+      },
+      {
+        "band": "sentence_similarity | band 10^9.0",
+        "ratio": 2.22212732679713
+      },
+      {
+        "band": "sentence_similarity | band 10^9.5",
+        "ratio": 1.1098471322704042
+      },
+      {
+        "band": "summarization | band 10^8.0",
+        "ratio": 1.8869812197769384
+      },
+      {
+        "band": "summarization | band 10^8.5",
+        "ratio": 2.1030110963085957
+      },
+      {
+        "band": "text_classification | band 10^7.5",
+        "ratio": 1.1671818539865655
+      },
+      {
+        "band": "text_classification | band 10^8.0",
+        "ratio": 1.6104522367590908
+      },
+      {
+        "band": "text_classification | band 10^8.5",
+        "ratio": 1.1453529085707421
+      },
+      {
+        "band": "text_generation | band 10^8.0",
+        "ratio": 3.105671743361392
+      },
+      {
+        "band": "text_generation | band 10^8.5",
+        "ratio": 1.859656173465732
+      },
+      {
+        "band": "text_generation | band 10^9.0",
+        "ratio": 2.1656477529074656
+      },
+      {
+        "band": "text_generation | band 10^9.5",
+        "ratio": 1.6356636919778156
+      },
+      {
+        "band": "text_generation | band 10^10.0",
+        "ratio": 7.39513702714019
+      },
+      {
+        "band": "text_generation | band 10^10.5",
+        "ratio": 2.2847798965684554
+      }
+    ]
+  },
+  "headroom": {
+    "actual_kwh": 14.815044687804056,
+    "best_in_band_kwh": 8.61150873453482,
+    "fraction_saved": 0.4187321796184706
+  },
+  "dtype_pairs": [
+    {
+      "task": "asr",
+      "band": 7.5,
+      "float32_median_kwh": 0.014994050981342254,
+      "float16_median_kwh": 0.0006196989124251928,
+      "ratio": 24.195703237017163
+    },
+    {
+      "task": "asr",
+      "band": 8.0,
+      "float32_median_kwh": 0.015750985073000212,
+      "float16_median_kwh": 0.008591796109542438,
+      "ratio": 1.8332587124019917
+    },
+    {
+      "task": "image_captioning",
+      "band": 9.5,
+      "float32_median_kwh": 0.10215210719384231,
+      "float16_median_kwh": 0.10334738562228481,
+      "ratio": 0.9884343622120155
+    },
+    {
+      "task": "image_classification",
+      "band": 7.5,
+      "float32_median_kwh": 0.0015308166135410417,
+      "float16_median_kwh": 0.0007589946349732202,
+      "ratio": 2.0169004404030524
+    },
+    {
+      "task": "image_classification",
+      "band": 8.0,
+      "float32_median_kwh": 0.001179549249193812,
+      "float16_median_kwh": 0.0011631231249422003,
+      "ratio": 1.0141224294310442
+    },
+    {
+      "task": "object_detection",
+      "band": 7.5,
+      "float32_median_kwh": 0.0021445893267811656,
+      "float16_median_kwh": 0.0029050046434462296,
+      "ratio": 0.7382395520845098
+    },
+    {
+      "task": "question_answering",
+      "band": 7.5,
+      "float32_median_kwh": 0.0002254597081453369,
+      "float16_median_kwh": 0.00024639319711432516,
+      "ratio": 0.9150403127433944
+    },
+    {
+      "task": "question_answering",
+      "band": 8.0,
+      "float32_median_kwh": 0.0008350810569517364,
+      "float16_median_kwh": 0.0017923508227684515,
+      "ratio": 0.4659138413884155
+    },
+    {
+      "task": "question_answering",
+      "band": 8.5,
+      "float32_median_kwh": 0.0018766848346800202,
+      "float16_median_kwh": 0.003970963176768194,
+      "ratio": 0.4726019232964477
+    },
+    {
+      "task": "sentence_similarity",
+      "band": 8.0,
+      "float32_median_kwh": 0.00025577460739754085,
+      "float16_median_kwh": 0.00024541714077770395,
+      "ratio": 1.0422035175987099
+    },
+    {
+      "task": "sentence_similarity",
+      "band": 8.5,
+      "float32_median_kwh": 0.0005891479296511904,
+      "float16_median_kwh": 0.0005946326979277217,
+      "ratio": 0.9907762080766067
+    },
+    {
+      "task": "sentence_similarity",
+      "band": 9.5,
+      "float32_median_kwh": 0.004704201318912737,
+      "float16_median_kwh": 0.005220944343417955,
+      "ratio": 0.9010249888687905
+    },
+    {
+      "task": "summarization",
+      "band": 8.0,
+      "float32_median_kwh": 0.0007848524889924491,
+      "float16_median_kwh": 0.001265070164833304,
+      "ratio": 0.6204023387871673
+    },
+    {
+      "task": "summarization",
+      "band": 8.5,
+      "float32_median_kwh": 0.004288572430855097,
+      "float16_median_kwh": 0.002781532655779806,
+      "ratio": 1.5418019349669618
+    },
+    {
+      "task": "text_classification",
+      "band": 7.5,
+      "float32_median_kwh": 0.000234079395596698,
+      "float16_median_kwh": 0.00021773597974501514,
+      "ratio": 1.0750607036596442
+    },
+    {
+      "task": "text_classification",
+      "band": 8.0,
+      "float32_median_kwh": 0.00027009267440645244,
+      "float16_median_kwh": 0.0003565813408208385,
+      "ratio": 0.7574503864523814
+    },
+    {
+      "task": "text_generation",
+      "band": 9.0,
+      "float32_median_kwh": 0.010815714652564878,
+      "float16_median_kwh": 0.016073793164579797,
+      "ratio": 0.6728787997843833
+    },
+    {
+      "task": "text_generation",
+      "band": 9.5,
+      "float32_median_kwh": 0.040721423688223984,
+      "float16_median_kwh": 0.046132019016697584,
+      "ratio": 0.8827149679593425
+    },
+    {
+      "task": "text_generation",
+      "band": 10.0,
+      "float32_median_kwh": 0.0319398923852269,
+      "float16_median_kwh": 0.07833887903216237,
+      "ratio": 0.40771444243048005
+    }
+  ],
+  "dtype_median_ratio": 0.9150403127433944,
+  "rows": [
+    {
+      "model": "asapp/sew-d-base-plus-400k-ft-ls100h",
+      "task": "asr",
+      "energy_kwh": 0.0015368147850065128,
+      "params": 176979103,
+      "dtype": "float32"
+    },
+    {
+      "model": "distil-whisper/distil-large-v2",
+      "task": "asr",
+      "energy_kwh": 0.021521125439108245,
+      "params": 756220160,
+      "dtype": "float32"
+    },
+    {
+      "model": "distil-whisper/distil-medium.en",
+      "task": "asr",
+      "energy_kwh": 0.01697139904933067,
+      "params": 394375168,
+      "dtype": "float32"
+    },
+    {
+      "model": "distil-whisper/distil-small.en",
+      "task": "asr",
+      "energy_kwh": 0.015568577010407213,
+      "params": 166132224,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/hubert-large-ls960-ft",
+      "task": "asr",
+      "energy_kwh": 0.0016150152086776615,
+      "params": 315438720,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/mms-1b-all",
+      "task": "asr",
+      "energy_kwh": 0.004284854705658603,
+      "params": 964648576,
+      "dtype": "float32"
+    },
+    {
+      "model": "facebook/s2t-small-librispeech-asr",
+      "task": "asr",
+      "energy_kwh": 0.01720176778918088,
+      "params": 31335424,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/wav2vec2-base-960h",
+      "task": "asr",
+      "energy_kwh": 0.0006196989124251928,
+      "params": 94371712,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai/whisper-base",
+      "task": "asr",
+      "energy_kwh": 0.016545972820101083,
+      "params": 72593920,
+      "dtype": "float32"
+    },
+    {
+      "model": "openai/whisper-large-v3",
+      "task": "asr",
+      "energy_kwh": 0.0866790655098633,
+      "params": 1543490560,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai/whisper-medium",
+      "task": "asr",
+      "energy_kwh": 0.06142162788726289,
+      "params": 763857920,
+      "dtype": "float32"
+    },
+    {
+      "model": "openai/whisper-small",
+      "task": "asr",
+      "energy_kwh": 0.029965155360993912,
+      "params": 241734912,
+      "dtype": "float32"
+    },
+    {
+      "model": "openai/whisper-tiny",
+      "task": "asr",
+      "energy_kwh": 0.013442129142583425,
+      "params": 37760640,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip-image-captioning-base",
+      "task": "image_captioning",
+      "energy_kwh": 0.047118370194667136,
+      "params": 224726017,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip-image-captioning-large",
+      "task": "image_captioning",
+      "energy_kwh": 0.048511440920231054,
+      "params": 447175937,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip2-flan-t5-xl",
+      "task": "image_captioning",
+      "energy_kwh": 0.10215210719384231,
+      "params": 3942446592,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip2-flan-t5-xxl",
+      "task": "image_captioning",
+      "energy_kwh": 0.17993096569465764,
+      "params": 12229596672,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip2-opt-2.7b",
+      "task": "image_captioning",
+      "energy_kwh": 0.10133552890169142,
+      "params": 3744679936,
+      "dtype": "float32"
+    },
+    {
+      "model": "Salesforce/blip2-opt-6.7b",
+      "task": "image_captioning",
+      "energy_kwh": 0.17495780185501958,
+      "params": 7752738304,
+      "dtype": "float32"
+    },
+    {
+      "model": "google/pix2struct-base",
+      "task": "image_captioning",
+      "energy_kwh": 0.04574709020875645,
+      "params": 282000000,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/git-base",
+      "task": "image_captioning",
+      "energy_kwh": 0.07470560173665604,
+      "params": 153147648,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/git-large-coco",
+      "task": "image_captioning",
+      "energy_kwh": 0.17031961717225103,
+      "params": 370724608,
+      "dtype": "float32"
+    },
+    {
+      "model": "sashakunitsyn/vlrm-blip2-opt-2.7b",
+      "task": "image_captioning",
+      "energy_kwh": 0.10334738562228481,
+      "params": 3744679936,
+      "dtype": "float16"
+    },
+    {
+      "model": "WinKawaks/vit-tiny-patch16-224",
+      "task": "image_classification",
+      "energy_kwh": 0.0003847505022445574,
+      "params": 5561472,
+      "dtype": "float32"
+    },
+    {
+      "model": "apple/mobilevit-small",
+      "task": "image_classification",
+      "energy_kwh": 0.0005120553818661943,
+      "params": 4937632,
+      "dtype": "float32"
+    },
+    {
+      "model": "deepmind/vision-perceiver-conv",
+      "task": "image_classification",
+      "energy_kwh": 0.002641365890868874,
+      "params": 41307218,
+      "dtype": "float32"
+    },
+    {
+      "model": "facebook/convnext-base-384-22k-1k",
+      "task": "image_classification",
+      "energy_kwh": 0.0011152139755038703,
+      "params": 87566464,
+      "dtype": "float32"
+    },
+    {
+      "model": "facebook/convnext-large-224",
+      "task": "image_classification",
+      "energy_kwh": 0.0009730105839629744,
+      "params": 196230336,
+      "dtype": "float32"
+    },
+    {
+      "model": "facebook/convnext-tiny-224",
+      "task": "image_classification",
+      "energy_kwh": 0.00045075399949183747,
+      "params": 27820128,
+      "dtype": "float32"
+    },
+    {
+      "model": "google/bit-50",
+      "task": "image_classification",
+      "energy_kwh": 0.0008317437209498735,
+      "params": 23500352,
+      "dtype": "float32"
+    },
+    {
+      "model": "google/efficientnet-b7",
+      "task": "image_classification",
+      "energy_kwh": 0.0018499837577637735,
+      "params": 63786960,
+      "dtype": "float32"
+    },
+    {
+      "model": "google/mobilenet_v2_1.0_224",
+      "task": "image_classification",
+      "energy_kwh": 0.0004064683251744028,
+      "params": 2223872,
+      "dtype": "float32"
+    },
+    {
+      "model": "google/vit-base-patch16-224",
+      "task": "image_classification",
+      "energy_kwh": 0.0005825953549653207,
+      "params": 86389248,
+      "dtype": "float16"
+    },
+    {
+      "model": "google/vit-base-patch16-384",
+      "task": "image_classification",
+      "energy_kwh": 0.0009914635153924322,
+      "params": 86681088,
+      "dtype": "float16"
+    },
+    {
+      "model": "google/vit-base-patch32-384",
+      "task": "image_classification",
+      "energy_kwh": 0.0007589946349732202,
+      "params": 88118784,
+      "dtype": "float16"
+    },
+    {
+      "model": "google/vit-large-patch32-384",
+      "task": "image_classification",
+      "energy_kwh": 0.0011631231249422003,
+      "params": 306657280,
+      "dtype": "float16"
+    },
+    {
+      "model": "microsoft/beit-base-patch16-224",
+      "task": "image_classification",
+      "energy_kwh": 0.0007415063154269319,
+      "params": 85761984,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/beit-base-patch16-224-pt22k-ft22k",
+      "task": "image_classification",
+      "energy_kwh": 0.0007789863176341782,
+      "params": 85761984,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/resnet-18",
+      "task": "image_classification",
+      "energy_kwh": 0.00029911504484738673,
+      "params": 11176512,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/resnet-50",
+      "task": "image_classification",
+      "energy_kwh": 0.0003904286734538687,
+      "params": 23508032,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/swin-base-patch4-window12-384",
+      "task": "image_classification",
+      "energy_kwh": 0.0015308166135410417,
+      "params": 86878584,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/swinv2-large-patch4-window12-192-22k",
+      "task": "image_classification",
+      "energy_kwh": 0.0013860879144246495,
+      "params": 195202932,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/swinv2-tiny-patch4-window16-256",
+      "task": "image_classification",
+      "energy_kwh": 0.000848116678493227,
+      "params": 27578154,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/swinv2-tiny-patch4-window8-256",
+      "task": "image_classification",
+      "energy_kwh": 0.0007677747808859881,
+      "params": 27578154,
+      "dtype": "float32"
+    },
+    {
+      "model": "nvidia/mit-b5",
+      "task": "image_classification",
+      "energy_kwh": 0.0024879305181205067,
+      "params": 81443008,
+      "dtype": "float32"
+    },
+    {
+      "model": "Mitsua/mitsua-diffusion-one",
+      "task": "image_generation",
+      "energy_kwh": 0.18681191386607826,
+      "params": 1593934015,
+      "dtype": "float16"
+    },
+    {
+      "model": "SimianLuo/LCM_Dreamshaper_v7",
+      "task": "image_generation",
+      "energy_kwh": 0.32204441110754656,
+      "params": 1370298815,
+      "dtype": "float16"
+    },
+    {
+      "model": "Yntec/epiCPhotoGasm",
+      "task": "image_generation",
+      "energy_kwh": 0.5865744907036616,
+      "params": 1066235307,
+      "dtype": "float16"
+    },
+    {
+      "model": "dreamlike-art/dreamlike-photoreal-2.0",
+      "task": "image_generation",
+      "energy_kwh": 0.5813318923429195,
+      "params": 1066235307,
+      "dtype": "float16"
+    },
+    {
+      "model": "gsdf/Counterfeit-V2.5",
+      "task": "image_generation",
+      "energy_kwh": 0.18736638611521114,
+      "params": 1066235307,
+      "dtype": "float16"
+    },
+    {
+      "model": "prompthero/openjourney",
+      "task": "image_generation",
+      "energy_kwh": 0.1968802236707196,
+      "params": 1370216895,
+      "dtype": "float16"
+    },
+    {
+      "model": "prompthero/openjourney-v4",
+      "task": "image_generation",
+      "energy_kwh": 0.20336733122151288,
+      "params": 1370216895,
+      "dtype": "float16"
+    },
+    {
+      "model": "stabilityai/sd-turbo",
+      "task": "image_generation",
+      "energy_kwh": 0.18986494633628012,
+      "params": 1289952427,
+      "dtype": "float16"
+    },
+    {
+      "model": "stabilityai/sdxl-turbo",
+      "task": "image_generation",
+      "energy_kwh": 0.38556879787145704,
+      "params": 3468837867,
+      "dtype": "float16"
+    },
+    {
+      "model": "stabilityai/stable-cascade",
+      "task": "image_generation",
+      "energy_kwh": 1.2143555385669864,
+      "params": 2276007870,
+      "dtype": "float16"
+    },
+    {
+      "model": "stabilityai/stable-diffusion-2-1",
+      "task": "image_generation",
+      "energy_kwh": 0.5344667333230447,
+      "params": 1289952427,
+      "dtype": "float16"
+    },
+    {
+      "model": "stabilityai/stable-diffusion-xl-base-1.0",
+      "task": "image_generation",
+      "energy_kwh": 1.6398454721253273,
+      "params": 3468837867,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/detr-resnet-101",
+      "task": "object_detection",
+      "energy_kwh": 0.002531398219561254,
+      "params": 60308416,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/detr-resnet-50-dc5",
+      "task": "object_detection",
+      "energy_kwh": 0.003278611067331205,
+      "params": 41368512,
+      "dtype": "float16"
+    },
+    {
+      "model": "hustvl/yolos-base",
+      "task": "object_detection",
+      "energy_kwh": 0.007980927134736682,
+      "params": 125952768,
+      "dtype": "float32"
+    },
+    {
+      "model": "hustvl/yolos-small",
+      "task": "object_detection",
+      "energy_kwh": 0.003281147624916514,
+      "params": 30204288,
+      "dtype": "float32"
+    },
+    {
+      "model": "hustvl/yolos-tiny",
+      "task": "object_detection",
+      "energy_kwh": 0.0010041655533324701,
+      "params": 6359040,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/conditional-detr-resnet-50",
+      "task": "object_detection",
+      "energy_kwh": 0.0021445893267811656,
+      "params": 43262402,
+      "dtype": "float32"
+    },
+    {
+      "model": "Falconsai/question_answering_v2",
+      "task": "question_answering",
+      "energy_kwh": 0.0002254597081453369,
+      "params": 66362880,
+      "dtype": "float32"
+    },
+    {
+      "model": "Intel/dynamic_tinybert",
+      "task": "question_answering",
+      "energy_kwh": 0.00020857152796818212,
+      "params": 66955008,
+      "dtype": "float16"
+    },
+    {
+      "model": "allenai/longformer-large-4096-finetuned-triviaqa",
+      "task": "question_answering",
+      "energy_kwh": 0.003970963176768194,
+      "params": 434600960,
+      "dtype": "float16"
+    },
+    {
+      "model": "csarron/mobilebert-uncased-squad-v2",
+      "task": "question_answering",
+      "energy_kwh": 0.0009365245547769518,
+      "params": 24581888,
+      "dtype": "float16"
+    },
+    {
+      "model": "deepset/bert-large-uncased-whole-word-masking-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.0010475373935861399,
+      "params": 335141888,
+      "dtype": "float16"
+    },
+    {
+      "model": "deepset/deberta-v3-base-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.0008124823444305207,
+      "params": 183831552,
+      "dtype": "float32"
+    },
+    {
+      "model": "deepset/deberta-v3-large-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.0018766848346800202,
+      "params": 434012160,
+      "dtype": "float32"
+    },
+    {
+      "model": "deepset/electra-base-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.00046862068045072647,
+      "params": 108891648,
+      "dtype": "float16"
+    },
+    {
+      "model": "deepset/minilm-uncased-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.00025281523002980145,
+      "params": 33360000,
+      "dtype": "float16"
+    },
+    {
+      "model": "distilbert/distilbert-base-cased-distilled-squad",
+      "task": "question_answering",
+      "energy_kwh": 0.0002399711641988489,
+      "params": 65190912,
+      "dtype": "float16"
+    },
+    {
+      "model": "google-t5/t5-11b",
+      "task": "question_answering",
+      "energy_kwh": 0.17813010925397316,
+      "params": 11307321344,
+      "dtype": "float16"
+    },
+    {
+      "model": "google-t5/t5-3b",
+      "task": "question_answering",
+      "energy_kwh": 0.08769785824156423,
+      "params": 2851598336,
+      "dtype": "float16"
+    },
+    {
+      "model": "google-t5/t5-base",
+      "task": "question_answering",
+      "energy_kwh": 0.03436274993462298,
+      "params": 222903552,
+      "dtype": "float16"
+    },
+    {
+      "model": "google-t5/t5-large",
+      "task": "question_answering",
+      "energy_kwh": 0.07227845601716326,
+      "params": 737668096,
+      "dtype": "float16"
+    },
+    {
+      "model": "google-t5/t5-small",
+      "task": "question_answering",
+      "energy_kwh": 0.020635068646930498,
+      "params": 60506624,
+      "dtype": "float16"
+    },
+    {
+      "model": "mrm8488/bert-tiny-finetuned-squadv2",
+      "task": "question_answering",
+      "energy_kwh": 5.536551651470489e-05,
+      "params": 4385920,
+      "dtype": "float16"
+    },
+    {
+      "model": "mrm8488/longformer-base-4096-finetuned-squadv2",
+      "task": "question_answering",
+      "energy_kwh": 0.0017923508227684515,
+      "params": 148659456,
+      "dtype": "float16"
+    },
+    {
+      "model": "timpal0l/mdeberta-v3-base-squad2",
+      "task": "question_answering",
+      "energy_kwh": 0.0008576797694729521,
+      "params": 278218752,
+      "dtype": "float32"
+    },
+    {
+      "model": "BAAI/bge-base-en-v1.5",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00025045711703199915,
+      "params": 109482240,
+      "dtype": "float32"
+    },
+    {
+      "model": "BAAI/bge-small-en-v1.5",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00019392804403253194,
+      "params": 33360000,
+      "dtype": "float32"
+    },
+    {
+      "model": "GritLM/GritLM-7B",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.005025232242405764,
+      "params": 7110660096,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "Salesforce/SFR-Embedding-Mistral",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.005220944343417955,
+      "params": 7110660096,
+      "dtype": "float16"
+    },
+    {
+      "model": "WhereIsAI/UAE-Large-V1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0006006388138438013,
+      "params": 335141888,
+      "dtype": "float32"
+    },
+    {
+      "model": "avsolatorio/GIST-Embedding-v0",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00025826923439282724,
+      "params": 109482240,
+      "dtype": "float32"
+    },
+    {
+      "model": "avsolatorio/GIST-all-MiniLM-L6-v2",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00010632850172953567,
+      "params": 22713216,
+      "dtype": "float32"
+    },
+    {
+      "model": "avsolatorio/GIST-large-Embedding-v0",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0005776570454585795,
+      "params": 335141888,
+      "dtype": "float32"
+    },
+    {
+      "model": "intfloat/e5-base-v2",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0002532799804022545,
+      "params": 109482240,
+      "dtype": "float32"
+    },
+    {
+      "model": "intfloat/e5-large-v2",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.000602341426321118,
+      "params": 335141888,
+      "dtype": "float32"
+    },
+    {
+      "model": "intfloat/multilingual-e5-large-instruct",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.000721829410795749,
+      "params": 559890432,
+      "dtype": "float16"
+    },
+    {
+      "model": "izhx/udever-bloom-1b1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0009687734694622918,
+      "params": 1065314304,
+      "dtype": "float32"
+    },
+    {
+      "model": "izhx/udever-bloom-3b",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0021527379999682237,
+      "params": 3002557440,
+      "dtype": "float32"
+    },
+    {
+      "model": "izhx/udever-bloom-7b1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.004704201318912737,
+      "params": 7069016064,
+      "dtype": "float32"
+    },
+    {
+      "model": "llmrails/ember-v1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0005760768775282088,
+      "params": 335141888,
+      "dtype": "float32"
+    },
+    {
+      "model": "mixedbread-ai/mxbai-embed-large-v1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0005904003056571127,
+      "params": 335141888,
+      "dtype": "float16"
+    },
+    {
+      "model": "nomic-ai/nomic-embed-text-v1",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00038046158214513073,
+      "params": 137000000,
+      "dtype": "float32"
+    },
+    {
+      "model": "thenlper/gte-base",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.00024541714077770395,
+      "params": 109482240,
+      "dtype": "float16"
+    },
+    {
+      "model": "thenlper/gte-large",
+      "task": "sentence_similarity",
+      "energy_kwh": 0.0005946326979277217,
+      "params": 335141888,
+      "dtype": "float16"
+    },
+    {
+      "model": "KipperDev/bart_summarizer_model",
+      "task": "summarization",
+      "energy_kwh": 0.0007848524889924491,
+      "params": 139420416,
+      "dtype": "float32"
+    },
+    {
+      "model": "facebook/bart-large-cnn",
+      "task": "summarization",
+      "energy_kwh": 0.002039253353623671,
+      "params": 406290432,
+      "dtype": "float16"
+    },
+    {
+      "model": "google/bigbird-pegasus-large-arxiv",
+      "task": "summarization",
+      "energy_kwh": 0.0035238119579359406,
+      "params": 576891904,
+      "dtype": "float16"
+    },
+    {
+      "model": "pszemraj/led-large-book-summary",
+      "task": "summarization",
+      "energy_kwh": 0.004288572430855097,
+      "params": 459801600,
+      "dtype": "float32"
+    },
+    {
+      "model": "sshleifer/distilbart-cnn-12-6",
+      "task": "summarization",
+      "energy_kwh": 0.0014810019070239377,
+      "params": 305510400,
+      "dtype": "float16"
+    },
+    {
+      "model": "sshleifer/distilbart-xsum-12-1",
+      "task": "summarization",
+      "energy_kwh": 0.0010491384226426702,
+      "params": 221527040,
+      "dtype": "float16"
+    },
+    {
+      "model": "Cheng98/bert-large-sst2",
+      "task": "text_classification",
+      "energy_kwh": 0.0009180142621886489,
+      "params": 333579264,
+      "dtype": "float32"
+    },
+    {
+      "model": "bhadresh-savani/electra-base-emotion",
+      "task": "text_classification",
+      "energy_kwh": 0.0002521368683758851,
+      "params": 33511168,
+      "dtype": "float32"
+    },
+    {
+      "model": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+      "task": "text_classification",
+      "energy_kwh": 0.00021773597974501514,
+      "params": 66362880,
+      "dtype": "float16"
+    },
+    {
+      "model": "lvwerra/distilbert-imdb",
+      "task": "text_classification",
+      "energy_kwh": 0.00021602192281751088,
+      "params": 66362880,
+      "dtype": "float32"
+    },
+    {
+      "model": "lxyuan/distilbert-base-multilingual-cased-sentiments-student",
+      "task": "text_classification",
+      "energy_kwh": 0.00022141689935395448,
+      "params": 134734080,
+      "dtype": "float32"
+    },
+    {
+      "model": "michelecafagna26/gpt2-medium-finetuned-sst2-sentiment",
+      "task": "text_classification",
+      "energy_kwh": 0.0008015121412091375,
+      "params": 354823168,
+      "dtype": "float32"
+    },
+    {
+      "model": "mnoukhov/gpt2-imdb-sentiment-classifier",
+      "task": "text_classification",
+      "energy_kwh": 0.00031876844945895045,
+      "params": 124439808,
+      "dtype": "float32"
+    },
+    {
+      "model": "nlptown/bert-base-multilingual-uncased-sentiment",
+      "task": "text_classification",
+      "energy_kwh": 0.0003565813408208385,
+      "params": 167356416,
+      "dtype": "float16"
+    },
+    {
+      "model": "01-ai/Yi-1.5-34B",
+      "task": "text_generation",
+      "energy_kwh": 0.4239666723119548,
+      "params": 33930165248,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "01-ai/Yi-1.5-6B",
+      "task": "text_generation",
+      "energy_kwh": 0.036451677244651745,
+      "params": 5798891520,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "01-ai/Yi-1.5-9B",
+      "task": "text_generation",
+      "energy_kwh": 0.055509722463298064,
+      "params": 8567263232,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "CohereForAI/aya-101",
+      "task": "text_generation",
+      "energy_kwh": 0.0319398923852269,
+      "params": 11896598528,
+      "dtype": "float32"
+    },
+    {
+      "model": "CohereForAI/aya-23-35B",
+      "task": "text_generation",
+      "energy_kwh": 0.4090310578356927,
+      "params": 34980831232,
+      "dtype": "float16"
+    },
+    {
+      "model": "CohereForAI/aya-23-8B",
+      "task": "text_generation",
+      "energy_kwh": 0.050361238150069404,
+      "params": 8028033024,
+      "dtype": "float16"
+    },
+    {
+      "model": "CohereForAI/c4ai-command-r-plus",
+      "task": "text_generation",
+      "energy_kwh": 1.1198913853846122,
+      "params": 103810674688,
+      "dtype": "float16"
+    },
+    {
+      "model": "CohereForAI/c4ai-command-r-v01",
+      "task": "text_generation",
+      "energy_kwh": 0.4270509165293489,
+      "params": 34980831232,
+      "dtype": "float16"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM-1.7B",
+      "task": "text_generation",
+      "energy_kwh": 0.012785934645407337,
+      "params": 1711376384,
+      "dtype": "float32"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM-135M",
+      "task": "text_generation",
+      "energy_kwh": 0.0072665603688051306,
+      "params": 134515008,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "HuggingFaceTB/SmolLM-360M",
+      "task": "text_generation",
+      "energy_kwh": 0.008800369151400788,
+      "params": 361821120,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "allenai/OLMo-1.7-7B-hf",
+      "task": "text_generation",
+      "energy_kwh": 0.040721423688223984,
+      "params": 6682050560,
+      "dtype": "float32"
+    },
+    {
+      "model": "allenai/OLMo-1B-hf",
+      "task": "text_generation",
+      "energy_kwh": 0.008888103499366019,
+      "params": 1176764416,
+      "dtype": "float32"
+    },
+    {
+      "model": "berkeley-nest/Starling-LM-7B-alpha",
+      "task": "text_generation",
+      "energy_kwh": 0.04829386649617336,
+      "params": 7110668288,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "deepseek-ai/DeepSeek-V2-Lite",
+      "task": "text_generation",
+      "energy_kwh": 0.23619988082086446,
+      "params": 15700000000,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "distilbert/distilgpt2",
+      "task": "text_generation",
+      "energy_kwh": 0.0014059794303420859,
+      "params": 81912576,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/opt-125m",
+      "task": "text_generation",
+      "energy_kwh": 0.002757663511684605,
+      "params": 125239296,
+      "dtype": "float16"
+    },
+    {
+      "model": "facebook/opt-2.7b",
+      "task": "text_generation",
+      "energy_kwh": 0.019248501371011,
+      "params": 2651596800,
+      "dtype": "float16"
+    },
+    {
+      "model": "google/gemma-2b",
+      "task": "text_generation",
+      "energy_kwh": 0.016848587562192385,
+      "params": 2506172416,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "google/gemma-7b",
+      "task": "text_generation",
+      "energy_kwh": 0.05101926195426358,
+      "params": 8537680896,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "meta-llama/Llama-2-13b-hf",
+      "task": "text_generation",
+      "energy_kwh": 0.07833887903216237,
+      "params": 12852024320,
+      "dtype": "float16"
+    },
+    {
+      "model": "meta-llama/Llama-2-70b-hf",
+      "task": "text_generation",
+      "energy_kwh": 0.8505796536854,
+      "params": 68714504192,
+      "dtype": "float16"
+    },
+    {
+      "model": "meta-llama/Llama-2-7b-hf",
+      "task": "text_generation",
+      "energy_kwh": 0.04190279988332577,
+      "params": 6607343616,
+      "dtype": "float16"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3-70B",
+      "task": "text_generation",
+      "energy_kwh": 0.8271958455617003,
+      "params": 69503033344,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3-8B",
+      "task": "text_generation",
+      "energy_kwh": 0.04461719274928115,
+      "params": 7504924672,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-70B",
+      "task": "text_generation",
+      "energy_kwh": 0.85701887019788,
+      "params": 69503033344,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B",
+      "task": "text_generation",
+      "energy_kwh": 0.045918372318001666,
+      "params": 8030000000,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "microsoft/phi-1",
+      "task": "text_generation",
+      "energy_kwh": 0.010815714652564878,
+      "params": 1313361920,
+      "dtype": "float32"
+    },
+    {
+      "model": "microsoft/phi-1_5",
+      "task": "text_generation",
+      "energy_kwh": 0.010834772973367013,
+      "params": 1313361920,
+      "dtype": "float16"
+    },
+    {
+      "model": "microsoft/phi-2",
+      "task": "text_generation",
+      "energy_kwh": 0.019046106403539653,
+      "params": 2648560640,
+      "dtype": "float16"
+    },
+    {
+      "model": "mistralai/Mistral-7B-v0.1",
+      "task": "text_generation",
+      "energy_kwh": 0.0490892784380577,
+      "params": 7110660096,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "mistralai/Mixtral-8x7B-v0.1",
+      "task": "text_generation",
+      "energy_kwh": 0.3750990944401469,
+      "params": 46571720704,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "openai-community/gpt2",
+      "task": "text_generation",
+      "energy_kwh": 0.002339770899592963,
+      "params": 124439808,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai-community/gpt2-large",
+      "task": "text_generation",
+      "energy_kwh": 0.00795154244456233,
+      "params": 774030080,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai-community/gpt2-medium",
+      "task": "text_generation",
+      "energy_kwh": 0.004732256035802606,
+      "params": 354823168,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai-community/gpt2-xl",
+      "task": "text_generation",
+      "energy_kwh": 0.013101479925619941,
+      "params": 1557611200,
+      "dtype": "float16"
+    },
+    {
+      "model": "openai-community/openai-gpt",
+      "task": "text_generation",
+      "energy_kwh": 0.004807277651374564,
+      "params": 116534784,
+      "dtype": "float16"
+    },
+    {
+      "model": "tiiuae/falcon-40b",
+      "task": "text_generation",
+      "energy_kwh": 0.47684789142245093,
+      "params": 41303293952,
+      "dtype": "bfloat16"
+    },
+    {
+      "model": "tiiuae/falcon-7b",
+      "task": "text_generation",
+      "energy_kwh": 0.0339371245663445,
+      "params": 6921720704,
+      "dtype": "bfloat16"
+    }
+  ]
+}
