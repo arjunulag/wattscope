@@ -45,6 +45,8 @@ def fmt_energy(kwh: float) -> str:
 
 
 def fmt_params(p: int) -> str:
+    if p >= 1e12:
+        return f"{p / 1e12:.0f}T"
     if p >= 1e9:
         return f"{p / 1e9:.1f}B"
     if p >= 1e6:
